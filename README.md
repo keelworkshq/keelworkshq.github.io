@@ -18,6 +18,7 @@ services/websites/      Websites & Web Development service + pricing
 about/                  about page
 contact/                contact page
 nepal-digital-impact/   Keelworks Nepal initiative page (EN/Nepali toggle)
+demo/                   RxSaarthi demo (built files only, noindex; source is in a separate private repo, replace the whole folder to update)
 404.html                custom "page not found" page (GitHub Pages serves it for any missing URL; noindex)
 assets/style.css        shared styles
 favicon.svg             favicon source (edit this, then regenerate the rest)
