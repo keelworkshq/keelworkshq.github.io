@@ -17,6 +17,7 @@ services/recruitment/   Cloud & DevOps Recruitment service
 services/websites/      Websites & Web Development service + pricing
 about/                  about page
 contact/                contact page
+products/rxsaarthi/     RxSaarthi product page, with the how to video (MP4 + poster, made by a recording script outside this repo)
 nepal-digital-impact/   Keelworks Nepal initiative page (EN/Nepali toggle)
 demo/                   RxSaarthi demo (built files only, noindex; source is in a separate private repo, replace the whole folder to update)
 404.html                custom "page not found" page (GitHub Pages serves it for any missing URL; noindex)
